@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>α7 III — Anatomy of a Camera</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Loader -->
+<div class="loader" id="loader">
+  <div class="loader-inner">
+    <span class="loader-mark">α7III</span>
+    <div class="loader-bar-track"><div class="loader-bar" id="loaderBar"></div></div>
+    <span class="loader-pct" id="loaderPct">0%</span>
+  </div>
+</div>
+
+<!-- Nav -->
+<header class="nav">
+  <div class="nav-mark">SONY <span>α7 III</span></div>
+  <nav class="nav-links">
+    <a href="#optics">Optics</a>
+    <a href="#sensor">Sensor</a>
+    <a href="#specs">Specs</a>
+    <a href="#gallery">Gallery</a>
+  </nav>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <p class="eyebrow">TEARDOWN FILM — 186 FRAMES, ONE TAKE</p>
+    <h1>The anatomy<br>of the <span>α7 III</span></h1>
+    <p class="hero-sub">Every photograph this camera will ever take begins here — glass, metal,
+      and silicon, arranged with intent. Scroll to take it apart, piece by piece.</p>
+    <div class="scroll-cue">
+      <span>Scroll</span>
+      <div class="scroll-cue-line"><i></i></div>
+    </div>
+  </div>
+</section>
+
+<!-- Scrubber -->
+<section class="scrubber" id="scrubber">
+  <div class="sticky">
+    <canvas id="canvas"></canvas>
+
+    <div class="stage-indicator">
+      <span class="stage-num" id="stageNum">01</span>
+      <span class="stage-track"><i id="stageFill"></i></span>
+      <span class="stage-total">05</span>
+    </div>
+
+    <div class="annotation" data-band="0">
+      <span class="tag">STAGE 01 — WHOLE</span>
+      <h2>One instrument.</h2>
+      <p>Assembled, closed, ready. Everything you're about to see folds into this
+        shape — 650 grams that fit in one hand.</p>
+    </div>
+
+    <div class="annotation" data-band="1">
+      <span class="tag">STAGE 02 — OPTICS</span>
+      <h2>Glass, in formation.</h2>
+      <p>The FE 28-70mm elements separate first — curved surfaces bent to bring
+        light to a single, precise point on the sensor plane behind them.</p>
+    </div>
+
+    <div class="annotation" data-band="2">
+      <span class="tag">STAGE 03 — MOUNT &amp; FOCUS</span>
+      <h2>The E-mount ring.</h2>
+      <p>The orange seal marks Sony's E-mount — the short flange distance that
+        lets 693 phase-detection points cover 93% of the frame, edge to edge.</p>
+    </div>
+
+    <div class="annotation" data-band="3">
+      <span class="tag">STAGE 04 — SENSOR &amp; ENGINE</span>
+      <h2>Where light becomes data.</h2>
+      <p>A 24.2MP back-illuminated Exmor R sensor, floating on a 5-axis
+        stabilization gimbal, feeding a BIONZ X processor built to keep up.</p>
+    </div>
+
+    <div class="annotation" data-band="4">
+      <span class="tag">STAGE 05 — FULL TEARDOWN</span>
+      <h2>Every layer, at once.</h2>
+      <p>Viewfinder, shutter unit, dual card bays, main board, body shell —
+        one continuous machine, laid open in a single line.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Specs -->
+<section class="specs" id="specs">
+  <div class="specs-head">
+    <p class="eyebrow">THE NUMBERS</p>
+    <h2>What's actually inside</h2>
+  </div>
+  <div class="specs-grid">
+    <div class="spec-card">
+      <span class="spec-value">24.2<small>MP</small></span>
+      <span class="spec-label">Back-illuminated Exmor R full-frame sensor</span>
+    </div>
+    <div class="spec-card">
+      <span class="spec-value">693</span>
+      <span class="spec-label">Phase-detection AF points, 93% frame coverage</span>
+    </div>
+    <div class="spec-card">
+      <span class="spec-value">5.0<small>STOPS</small></span>
+      <span class="spec-label">5-axis in-body image stabilization</span>
+    </div>
+    <div class="spec-card">
+      <span class="spec-value">10<small>FPS</small></span>
+      <span class="spec-label">Continuous shooting with full AF/AE tracking</span>
+    </div>
+    <div class="spec-card">
+      <span class="spec-value">51200<small>ISO</small></span>
+      <span class="spec-label">Native sensitivity ceiling, expandable further</span>
+    </div>
+    <div class="spec-card">
+      <span class="spec-value">2×<small>SLOT</small></span>
+      <span class="spec-label">Dual card bays — one rated UHS-II</span>
+    </div>
+  </div>
+</section>
+
+<!-- Gallery -->
+<section class="gallery" id="gallery">
+  <p class="eyebrow">STILLS FROM THE TEARDOWN</p>
+  <div class="gallery-grid">
+    <div class="gallery-item" data-frame="1"><img src="images/frame_001.jpg" alt="Camera assembled" loading="lazy"></div>
+    <div class="gallery-item" data-frame="70"><img src="images/frame_070.jpg" alt="Lens elements separating" loading="lazy"></div>
+    <div class="gallery-item" data-frame="150"><img src="images/frame_150.jpg" alt="Sensor and main board exposed" loading="lazy"></div>
+    <div class="gallery-item" data-frame="186"><img src="images/frame_186.jpg" alt="Full exploded teardown" loading="lazy"></div>
+  </div>
+</section>
+
+<!-- Closing -->
+<section class="closing">
+  <p class="eyebrow">REASSEMBLED</p>
+  <h2>Put back together,<br>it disappears into the shot.</h2>
+  <p class="closing-sub">That's the whole point of good engineering — you only notice
+    it when someone takes it apart.</p>
+  <button class="replay-btn" id="replayBtn">Watch the teardown again ↑</button>
+</section>
+
+<footer class="footer">
+  <span>Shree Ram Computer</span>
+  <span>Teardown film built from a 186-frame photo sequence · Sony α7 III</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
