@@ -3,7 +3,7 @@
 
   var TOTAL_FRAMES = 186;
   var FRAME_PATH = function (i) {
-    return "frame_" + String(i).padStart(3, "0") + ".jpg";
+    return "images/frame_" + String(i).padStart(3, "0") + ".jpg";
   };
 
   var canvas = document.getElementById("canvas");
